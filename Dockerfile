@@ -1,4 +1,4 @@
-FROM thezake/rename:v2
+FROM thezake/filestore:v1
 
 WORKDIR /usr/src/app
 
